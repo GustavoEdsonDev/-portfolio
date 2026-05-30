@@ -1,55 +1,94 @@
-import { Button } from "../Button";
-import { Skills } from "../Skills";
+import { Button } from "@/components/Button";
+import { Skills } from "@/components/Skills";
 
 export const About = () => {
+  const skills = [
+    "JavaScript",
+    "TypeScript",
+    "React.js",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "Supabase",
+    "MySQL",
+    "MongoDB",
+    "Python",
+    "C#",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+    "Styled-Components",
+    "IA aplicada ao desenvolvimento",
+  ];
+
   return (
-    <section className="mt-20">
-      <h2 className="text-center text-3xl uppercase underline p-4 lin text-red-600 font-extrabold">
-        about me
-      </h2>
-      <p className="text-center text-2xl">
-        Here you will find more information about me, what I do, and my current
-        skills mostly in terms of programming and technology
-      </p>
-      <div className="flex justify-center flex-wrap mt-10 gap-5">
-        <div className="w-[40%] text leading-10">
-          <h2 className="text-3xl font-extrabold ">Know About me!</h2>
-          <p>Hi! I'm Gustavo Edson, a passionate developer based in Brazil.</p>
-          <p>
-            I have strong experience with TypeScript, JavaScript, Node.js,
-            React.js, and Next.js, working across both frontend and backend
-            development.
-          </p>
-          <p>
-            Throughout my career, I've built efficient, scalable digital
-            solutions with a focus on clean, high-quality code. I enjoy tackling
-            new challenges, learning continuously, and collaborating with others
-            to create impactful products.
-          </p>
-          <p>
-            If you're looking for someone to help bring your ideas to life, I'd
-            love to connect. Let's build something great together!
-          </p>
-          <Button text="contact" />
+    <section id="about" className="mx-auto mt-24 max-w-6xl px-6 py-16">
+      <div className="mx-auto max-w-3xl text-center">
+        <span className="text-sm font-semibold uppercase tracking-[0.3em] text-red-500">
+          Sobre mim
+        </span>
+
+        <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
+          Conheça um pouco mais sobre mim
+        </h2>
+
+        <p className="mt-5 text-base leading-7 text-muted-foreground md:text-lg">
+          Aqui você encontrará mais informações sobre quem eu sou, o que faço e
+          minhas habilidades atuais nas áreas de programação e tecnologia.
+        </p>
+      </div>
+
+      <div className="mt-16 grid gap-12 md:grid-cols-2 md:items-start">
+        <div className="rounded-2xl border border-white/10 bg-background p-6 shadow-sm">
+          <h3 className="text-2xl font-bold text-foreground">
+            Desenvolvedor Full-Stack em formação
+          </h3>
+
+          <div className="mt-5 space-y-4 text-sm leading-7 text-muted-foreground md:text-base">
+            <p>
+              Olá! Eu sou Gustavo Edson Nunes, brasileiro e estudante de
+              Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia,
+              desenvolvimento web e criação de interfaces modernas.
+            </p>
+
+            <p>
+              Tenho experiência com TypeScript, JavaScript, React.js, Next.js,
+              Node.js e Supabase, atuando tanto no desenvolvimento frontend
+              quanto backend.
+            </p>
+
+            <p>
+              Ao longo da minha trajetória, venho desenvolvendo projetos
+              práticos com autenticação, dashboards, CRUDs, banco de dados,
+              responsividade e foco em experiência do usuário.
+            </p>
+
+            <p>
+              Gosto de aprender continuamente, resolver problemas e transformar
+              ideias em aplicações reais, úteis e bem estruturadas.
+            </p>
+          </div>
+
+          <div className="mt-6">
+            <a href="#footer">
+              <Button text="Entrar em contato" />
+            </a>
+          </div>
         </div>
-        <div className="w-[40%]">
-          <h2 className="text-3xl font-extrabold">My Skills</h2>
-          <Skills
-            skills={[
-              "JavaScript",
-              "TypeScript",
-              "Next.js",
-              "MySQL",
-              "Python",
-              "C#",
-              "HTML",
-              "TailwindCSS",
-              "CSS",
-              "MongoDB",
-              "Styled-Components",
-              "Express",
-            ]}
-          />
+
+        <div className="rounded-2xl border border-white/10 bg-background p-6 shadow-sm">
+          <h3 className="text-2xl font-bold text-foreground">
+            Minhas habilidades
+          </h3>
+
+          <p className="mt-3 text-sm leading-6 text-muted-foreground">
+            Tecnologias e ferramentas que utilizo para criar aplicações
+            modernas, responsivas e escaláveis.
+          </p>
+
+          <div className="mt-6">
+            <Skills skills={skills} />
+          </div>
         </div>
       </div>
     </section>

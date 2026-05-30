@@ -1,4 +1,4 @@
-import { Button } from "../Button";
+import { Button } from "@/components/Button";
 
 type PropsCard = {
   img?: string;
@@ -9,17 +9,32 @@ type PropsCard = {
 
 export const Card = ({ img, title, description, link }: PropsCard) => {
   return (
-    <div className="h-[100%] w-[100%] flex p-5 justify-around gap-3 rounded-2xl">
-      <div>
-        <img src={img} alt={img} className="w-2xl" />
+    <article className="mx-auto grid w-full max-w-5xl overflow-hidden rounded-xl border border-zinc-200 bg-white shadow-sm md:grid-cols-[380px_1fr]">
+      {img && (
+        <div className="h-[220px] overflow-hidden bg-zinc-900 md:h-[240px]">
+          <img
+            src={img}
+            alt={`Imagem do projeto ${title}`}
+            className="h-full w-full object-cover object-top"
+          />
+        </div>
+      )}
+
+      <div className="flex flex-col justify-center gap-3 p-5">
+        <h3 className="text-xl font-bold text-zinc-950 md:text-2xl">
+          {title}
+        </h3>
+
+        <p className="max-w-xl text-sm leading-6 text-zinc-700">
+          {description}
+        </p>
+
+        {link && (
+          <a href={link} target="_blank" rel="noreferrer" className="w-fit">
+            <Button text="Visitar projeto" />
+          </a>
+        )}
       </div>
-      <div>
-        <h2 className="text-3xl">{title}</h2>
-        <p className="w-[50%]">{description}</p>
-        <a href={link}>
-          <Button text="visit project" />
-        </a>
-      </div>
-    </div>
+    </article>
   );
 };
