@@ -18,7 +18,7 @@ export const Footer = ({
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-background px-6 py-10 text-foreground bg-red-500" id="footer">
+    <footer className="border-t border-white/10 bg-[#050a12] px-6 py-10 text-foreground" id="footer">
       <div className="mx-auto flex max-w-6xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div>
           <h2 className="text-xl font-semibold">{title}</h2>

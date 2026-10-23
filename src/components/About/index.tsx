@@ -22,9 +22,9 @@ export const About = () => {
   ];
 
   return (
-    <section id="about" className="mx-auto mt-24 max-w-6xl px-6 py-16">
+    <section id="about" className="mx-auto max-w-6xl px-6 py-24">
       <div className="mx-auto max-w-3xl text-center">
-        <span className="text-sm font-semibold uppercase tracking-[0.3em] text-red-500">
+        <span className="text-sm font-semibold uppercase tracking-[0.3em] text-primary">
           Sobre mim
         </span>
 
@@ -39,7 +39,7 @@ export const About = () => {
       </div>
 
       <div className="mt-16 grid gap-12 md:grid-cols-2 md:items-start">
-        <div className="rounded-2xl border border-white/10 bg-background p-6 shadow-sm">
+        <div className="rounded-2xl border border-border bg-card/70 p-6 shadow-xl shadow-black/10">
           <h3 className="text-2xl font-bold text-foreground">
             Desenvolvedor Full-Stack em formação
           </h3>
@@ -76,7 +76,7 @@ export const About = () => {
           </div>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-background p-6 shadow-sm">
+        <div className="rounded-2xl border border-border bg-card/70 p-6 shadow-xl shadow-black/10">
           <h3 className="text-2xl font-bold text-foreground">
             Minhas habilidades
           </h3>
